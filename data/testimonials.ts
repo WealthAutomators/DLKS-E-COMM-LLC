@@ -71,7 +71,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     text: "Simple, well designed, and it just works. The Structured Travel Weekender Bag gets used every day, and I still appreciate the water-resistant shell every time.",
     image: "/products/travel-weekender-bag-1.jpg",
-    location: "Huntington Station, NY",
+    location: "Austin, TX",
   },
   {
     id: "10",
