@@ -12,7 +12,7 @@ export function CustomerReviews() {
       <Container className="relative">
         <SectionHeading
           title="Customer Reviews"
-          subtitle="Verified shoppers on the DLKS experience — premium, seamless, and reliable."
+          subtitle="What customers say about the products they use every day."
           centered
         />
         <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -23,7 +23,7 @@ export function CustomerReviews() {
             >
               <div className="mb-4 flex items-center gap-3">
                 <Image
-                  src={`/reviews/review-${((Number(t.id) - 1) % 8) + 1}.jpg`}
+                  src={t.image}
                   alt={t.name}
                   width={44}
                   height={44}
